@@ -51,7 +51,7 @@ Bioconductor](http://bioconductor.org/packages/derfinder) or at the
 ## Further documentation
 
 You can generate HTML reports from the results using **regionReport**
-available [here](https://github.com/lcolladotor/regionReport).
+available [here](https://github.com/leekgroup/regionReport).
 
 ## Installation instructions
 

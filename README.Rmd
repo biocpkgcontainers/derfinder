@@ -41,7 +41,7 @@ For more information about `derfinder` check the vignettes [through Bioconductor
 ## Further documentation
 
 You can generate HTML reports from the results using __regionReport__ 
-available [here](https://github.com/lcolladotor/regionReport).
+available [here](https://github.com/leekgroup/regionReport).
 
 ## Installation instructions
 

@@ -58,8 +58,9 @@ Description: This package provides functions for annotation-agnostic
     ChIP-seq peaks.
 License: Artistic-2.0
 LazyData: true
-URL: https://github.com/lcolladotor/derfinder
-BugReports: https://support.bioconductor.org/t/derfinder/
+URL: https://github.com/lcolladotor/derfinder,
+    https://lcolladotor.github.io/derfinder/
+BugReports: https://support.bioconductor.org/tag/derfinder
 biocViews: DifferentialExpression, Sequencing, RNASeq, ChIPSeq,
     DifferentialPeakCalling, Software, ImmunoOncology, Coverage
 RoxygenNote: 7.3.2
