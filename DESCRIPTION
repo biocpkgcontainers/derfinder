@@ -2,7 +2,7 @@ Package: derfinder
 Type: Package
 Title: Annotation-agnostic differential expression analysis of RNA-seq data at
     base-pair resolution via the DER Finder approach
-Version: 1.49.1
+Version: 1.49.2
 Date: 2026-12-11
 Authors@R: c(person("Leonardo", "Collado-Torres", role = c("aut", "cre"), email
     = "lcolladotor@gmail.com", comment = c(ORCID = "0000-0003-2140-308X")),
@@ -19,6 +19,7 @@ Imports:
     AnnotationDbi (>= 1.27.9),
     BiocParallel (>= 1.15.15),
     bumphunter (>= 1.9.2),
+    cli (>= 3.6.0),
     derfinderHelper (>= 1.1.0),
     Seqinfo (>= 0.99.2),
     GenomeInfoDb (>= 1.45.9),
@@ -30,6 +31,7 @@ Imports:
     IRanges (>= 2.3.23),
     methods,
     qvalue (>= 1.99.0),
+    rlang (>= 1.0.0),
     Rsamtools (>= 2.25.1),
     rtracklayer,
     S4Vectors (>= 0.23.19),
